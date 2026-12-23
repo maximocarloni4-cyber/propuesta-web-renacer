@@ -1,0 +1,9 @@
+/* Renacer: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#FCF8FB; --paper2:#F1E3EE; --field:#FFFFFF;
+  --ink:#35102D; --soft:#5C3B55; --muted:#745169;
+  --line:#E3CEDE; --edge:#9A7992;
+  --accent:#8F1C77; --accent2:#6F145C; --on:#FFFFFF; --accent-t:#8F1C77;
+  --disp:'Philosopher',Georgia,serif; --sans:'Nunito',system-ui,sans-serif;
+  --dw:700; --ds:1.02; --ds3:1.02; --ls:-.01em; --r:24px; --rb:999px;
+}

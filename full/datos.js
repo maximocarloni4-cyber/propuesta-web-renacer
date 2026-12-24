@@ -6,6 +6,15 @@ window.NEG={
  "tel": "03415556508",
  "pre": "clase-",
  "unico": 1,
+ "mano": {
+  "act": [
+   [
+    ".una .bt",
+    ".una ul li:last-child b",
+    " por mes"
+   ]
+  ]
+ },
  "sumado": "sumada",
  "items": [
   {

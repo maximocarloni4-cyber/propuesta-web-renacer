@@ -7,6 +7,8 @@
 .aviso{position:fixed;left:50%;bottom:84px;translate:-50% 20px;opacity:0;pointer-events:none;transition:.25s;z-index:90;background:#111;color:#fff;padding:12px 20px;border-radius:6px;font-size:1rem;max-width:88vw}.aviso.on{opacity:1;translate:-50% 0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 body{overflow-x:clip}
+
+mark.tbd{white-space:nowrap}
 :root{--v:#6B1F6E;--o:#35102D;--l:#A6CE39;--li:#F3E4F5}
 body{font:400 1.12rem/1.6 'Nunito Sans',sans-serif;color:var(--o);background:var(--li)}.draft{background:var(--o);color:#f3e4f5}:focus-visible{outline:3px solid var(--v);outline-offset:4px}h1,h2{font-family:Gabriela,serif;font-weight:400;line-height:1.05}h1{font-size:clamp(2.9rem,6.4vw,6rem)}h2{font-size:clamp(1.9rem,3.8vw,3.3rem)}
 .lom{background:var(--v);border-radius:0 0 50% 50%/0 0 100% 100%;height:118px;margin-bottom:70px;position:relative;z-index:5}.lom nav{display:grid;grid-template-columns:1fr 1fr 170px 1fr 1fr;max-width:1000px;margin:auto;justify-items:center}.lom nav a{color:#fff;text-decoration:none;font:400 1.25rem Gabriela;padding:20px 8px}.lom nav a:hover,.lom [aria-current]{color:#d3ee86}.lom .lo{padding:14px 0 0!important}.lo img{width:150px;height:150px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 8px var(--li)}
